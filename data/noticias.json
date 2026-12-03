@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-02T17:24:12.376Z",
+ "actualizado": "2026-12-03T19:03:08.130Z",
  "items": [
+  {
+   "titulo": "Incendio de basura afecta cables de energía, telefonía y fibra óptica en Caucasia",
+   "url": "https://www.minuto30.com/incendio-de-basura-afecta-cables-de-energia-telefonia-y-fibra-optica-en-caucasia/1737261/",
+   "fuente": "Minuto30",
+   "fecha": "2026-12-02T11:40:00.000Z",
+   "imagen": "https://staticprd.minuto30.com/wp-content/uploads/2026/12/1-caucasia_destacada_3fotos_1280x720.jpg"
+  },
   {
    "titulo": "Rescatan con vida a joven de Caucasia en accidente de Ciénaga de Oro",
    "url": "https://www.minuto30.com/rescatan-con-vida-a-joven-de-caucasia-en-accidente-de-cienaga-de-oro/1735924/",
@@ -262,10 +269,25 @@
    "_intentado": true
   },
   {
+   "titulo": "Dragas y ‘dragones’ para la minería ilegal se disparan en Bajo Cauca: habría más de 200",
+   "url": "https://www.elcolombiano.com/antioquia/mineria-ilegal-bajo-cauca-mas-200-dragas-rio-nechi-IB41403586",
+   "fuente": "El Colombiano",
+   "fecha": "2026-09-22T12:40:00.000Z",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/1281x854/0c134/1280d720/none/11101/VXVF/nechi-2_51696431_20260922183630.jpg"
+  },
+  {
    "titulo": "Un hombre murió en medio de corralejas clandestinas de Caucasia, Antioquia",
    "url": "https://www.msn.com/es-co/noticias/other/un-hombre-muri%C3%B3-en-medio-de-corralejas-clandestinas-de-caucasia-antioquia/ar-AA2atTLB",
    "fuente": "El Espectador on MSN",
    "fecha": "2026-08-19T08:29:41.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Se levanta el paro minero en el Bajo Cauca tras bloqueos y pérdidas por $20.000 millones",
+   "url": "https://www.msn.com/es-co/noticias/other/se-levanta-el-paro-minero-en-el-bajo-cauca-tras-bloqueos-y-p%C3%A9rdidas-por-20000-millones/ar-AA1ZzYBr",
+   "fuente": "MSN",
+   "fecha": "2026-03-27T18:52:00.000Z",
    "imagen": "",
    "_intentado": true
   },
